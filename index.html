@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Jurey Vallejo | Web Developer & Designer">
+  <title>Jurey Vallejo | Web Developer</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      line-height: 1.6;
+      background: linear-gradient(135deg, rgb(173, 216, 230), rgb(240, 128, 128));
+      color: #222;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 2rem 0;
+    }
+
+    /* Header */
+    .header {
+      text-align: center;
+      padding: 3rem 0;
+      background: rgba(0, 0, 0, 0.7);
+      color: white;
+    }
+
+    .header__title {
+      font-size: 2.8rem;
+      font-weight: bold;
+    }
+
+    .header__subtitle {
+      font-size: 1.2rem;
+      margin-top: 0.5rem;
+      color: #f1f1f1;
+    }
+
+    .nav__list {
+      display: flex;
+      justify-content: center;
+      list-style: none;
+      margin-top: 1.5rem;
+      gap: 2rem;
+    }
+
+    .nav__link {
+      position: relative;
+      text-decoration: none;
+      font-weight: bold;
+      color: #fff;
+      padding-bottom: 5px;
+    }
+
+    .nav__link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 2px;
+      background: #ff9800;
+      transition: width 0.3s;
+    }
+
+    .nav__link:hover::after {
+      width: 100%;
+    }
+
+    /* Sections */
+    .section {
+      padding: 4rem 1rem;
+    }
+
+    .section__title {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 2.5rem;
+      color: #111;
+    }
+
+    /* About */
+    .about__content {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      align-items: center;
+      justify-content: center;
+      background: white;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    .about__image img {
+      border-radius: 12px;
+      max-width: 260px;
+      border: 4px solid #ddd;
+    }
+
+    .about__text {
+      max-width: 500px;
+    }
+
+    .about__text h2 {
+      margin-bottom: 1rem;
+      font-size: 1.8rem;
+      color: #333;
+    }
+
+    /* Projects */
+    .projects__grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+    }
+
+    .project-card {
+      background: white;
+      padding: 2rem;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .project-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 10px 18px rgba(0,0,0,0.15);
+    }
+
+    .project-card h3 {
+      margin-bottom: 1rem;
+      font-size: 1.4rem;
+      color: #333;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.6rem 1.4rem;
+      background: #ff9800;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background: #e68900;
+    }
+
+    /* Footer */
+    .footer {
+      text-align: center;
+      padding: 2rem;
+      background: rgba(0, 0, 0, 0.8);
+      color: #ddd;
+    }
+
+    .footer a {
+      color: #ff9800;
+      text-decoration: none;
+      margin: 0 0.5rem;
+    }
+
+    .footer__copy {
+      margin-top: 1rem;
+      font-size: 0.9rem;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container header__content">
+      <h1 class="header__title">Jurey Vallejo</h1>
+      <p class="header__subtitle">Web Developer • Designer • Problem Solver</p>
+      <nav class="nav">
+        <ul class="nav__list">
+          <li><a href="#about" class="nav__link">About</a></li>
+          <li><a href="#projects" class="nav__link">Projects</a></li>
+          <li><a href="#contact" class="nav__link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main id="main-content">
+    <!-- About -->
+    <section id="about" class="section about">
+      <div class="container about__content">
+        <div class="about__image">
+          <img src="https://as2.ftcdn.net/v2/jpg/05/64/07/47/1000_F_564074700_SDK3M59IhUvGldVAMUoewXXpyTC0DlIi.jpg" 
+               alt="Jurey Vallejo smiling" width="300" height="300">
+        </div>
+        <div class="about__text">
+          <h2>About Me</h2>
+          <p>Hello! I'm <strong>Jurey</strong>, a web developer passionate about turning ideas into interactive and accessible websites.</p>
+          <p>I specialize in <strong>front-end development</strong>, <strong>UI/UX design</strong>, and building digital experiences that are clean, functional, and engaging.</p>
+          <p>Outside of coding, I enjoy exploring tech tools, hiking 🌱, and photography 📸.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section projects">
+      <div class="container">
+        <h2 class="section__title">My Projects</h2>
+        <div class="projects__grid">
+          <article class="project-card">
+            <h3>Online Store Platform</h3>
+            <p>An e-commerce website with product filters, search, and a smooth checkout system.</p>
+            <a href="#" class="btn">View Project</a>
+          </article>
+
+          <article class="project-card">
+            <h3>Task & Productivity App</h3>
+            <p>A productivity app to organize tasks, set reminders, and track progress effectively.</p>
+            <a href="#" class="btn">View Project</a>
+          </article>
+
+          <article class="project-card">
+            <h3>Expense Tracker</h3>
+            <p>A finance tracker that visualizes income and expenses with easy-to-read charts.</p>
+            <a href="#" class="btn">View Project</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="contact" class="footer">
+    <div class="container">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:Vallejo.Jurey@example.com">Vallejo.Jurey@example.com</a></p>
+      <p class="footer__copy">© <span class="year">2025</span> Jurey Vallejo</p>
+    </div>
+  </footer>
+</body>
+</html>
